@@ -1,0 +1,1 @@
+hay que instalar flet,  se usa el siguiente codigo: pip install flet :) 
